@@ -54,6 +54,8 @@ Azure Login Action supports different ways of authentication with Azure.
 - Login with System-assigned Managed Identity
 - Login with User-assigned Managed Identity
 
+For an interactive setup walkthrough, see the [Azure Login setup assistant prompt](.github/prompts/azure-login.prompt.md). It can guide a manual, browser-assisted, or script-assisted setup while requiring approval before browser actions, file changes, or command execution. The action itself remains non-interactive.
+
 **We recommend using OIDC based authentication for increased security.**
 
 > [!WARNING]
